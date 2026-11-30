@@ -61,7 +61,6 @@ pub(crate) mod presentation {
 // ---
 
 #[doc(hidden)]
-#[allow(unused_imports)]
 pub mod exports {
     // This mod represents how clients see the library, and can differ from the
     // internal structure.

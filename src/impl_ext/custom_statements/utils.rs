@@ -162,9 +162,7 @@ pub(crate) fn hledger(
 }
 
 #[derive(Debug)]
-#[allow(dead_code)]
 pub(crate) enum RegisterQuery {
-    Account(String),
     Tag {
         key: &'static str,
         value: &'static str,
@@ -194,10 +192,6 @@ pub(crate) fn hledger_register(
         .arg("register");
 
     match &query {
-        RegisterQuery::Account(account) => {
-            let account_query = format!("^{}($|:)", account);
-            cmd.arg(account_query);
-        }
         RegisterQuery::Tag { key, value } => {
             let tag_query = format!("tag:{}={}", key, value);
             cmd.arg(tag_query);
