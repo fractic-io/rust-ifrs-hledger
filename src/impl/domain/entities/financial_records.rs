@@ -28,7 +28,10 @@ pub(crate) struct FinancialRecordSpecs<H: Handlers> {
 // ---
 
 #[derive(Debug)]
-#[allow(non_camel_case_types)]
+#[allow(
+    non_camel_case_types,
+    reason = "the `_IntermediateN` suffix numbers the processing stage"
+)]
 pub(crate) struct FinancialRecords_Intermediate1<H: Handlers> {
     // Partially processed:
     pub transaction_specs: Vec<DecoratedTransactionSpec<H>>,
@@ -41,7 +44,10 @@ pub(crate) struct FinancialRecords_Intermediate1<H: Handlers> {
 // ---
 
 #[derive(Debug)]
-#[allow(non_camel_case_types)]
+#[allow(
+    non_camel_case_types,
+    reason = "the `_IntermediateN` suffix numbers the processing stage"
+)]
 pub(crate) struct FinancialRecords_Intermediate2<H: Handlers> {
     // Processed:
     pub transactions: Vec<Transaction>,
