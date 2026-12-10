@@ -29,6 +29,7 @@ pub use crate::domain::entities::transaction_spec::{
     AccountingLogic, BackingAccount, CommonStockWhileUnpaid, DecoratedTransactionSpec,
     ShareIssuanceCostBookTo, TransactionSpecId,
 };
+pub use crate::domain::logic::spec_processor::UnreimbursedEntry;
 pub use crate::presentation::utils::format_amount;
 
 // Statements and entries derived from the records.

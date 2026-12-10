@@ -28,6 +28,9 @@ serde_json = "^1.0.140"
 textwrap = "^0.16.2"
 tokio = { version = "^1.43.0", features = ["fs"] }
 
+[dev-dependencies]
+serde = { version = "^1.0.218", features = ["derive"] }
+
 [lints.clippy]
 # Constructing an error reports it, so a fallback must be built only when it is taken.
 or_fun_call = "warn"
