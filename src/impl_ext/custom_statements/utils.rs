@@ -152,7 +152,7 @@ pub(crate) fn hledger(
                 .find(|r| r.as_ref().is_ok_and(|r| r[0] == *search))
                 .and_then(|r| r.ok())
                 .and_then(|r| r.iter().next_back().map(|s| s.to_owned()))
-                .unwrap_or("0".to_string());
+                .unwrap_or_else(|| "0".to_string());
             amount_str.parse::<f64>().map_err(|e| {
                 HledgerQueryInvalidResponse::with_debug(&cmd, query.dbg(), fetch.dbg(), &e)
             })?
