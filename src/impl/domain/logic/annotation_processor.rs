@@ -81,7 +81,7 @@ impl<'a> AnnotationProcessor<'a> {
                             .collect::<Vec<_>>();
                         format!(
                             "{} ({} | {:.2} | {})",
-                            account.0.as_ref().unwrap_or(&"Unknown".to_string()),
+                            account.0.as_deref().unwrap_or("Unknown"),
                             entries.len(),
                             entries
                                 .iter()

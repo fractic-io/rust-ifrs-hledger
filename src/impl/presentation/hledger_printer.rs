@@ -128,8 +128,8 @@ impl HledgerPrinter {
             v
         };
         for tx in sorted_transactions {
-            let label = financial_records.label_lookup.get(&tx.spec_id).map_or(
-                "(unknown)".to_string(),
+            let label = financial_records.label_lookup.get(&tx.spec_id).map_or_else(
+                || "(unknown)".to_string(),
                 |label| {
                     if let Some(comment) = &tx.comment {
                         format!("{} | {}: {}", label.payee, comment, label.description)
