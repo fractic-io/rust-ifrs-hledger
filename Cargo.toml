@@ -1,16 +1,22 @@
 [package]
 name = "fractic-ifrs-hledger"
-version = "0.1.0"
+version = "0.2.0-beta.1"
 edition = "2021"
+description = "Generates hledger journals and IFRS-style statements from CSV records of a company's transactions."
+license = "MIT"
+repository = "https://github.com/fractic-io/rust-ifrs-hledger"
+readme = "README.md"
+keywords = ["hledger", "accounting", "ifrs", "finance"]
+categories = ["finance"]
 
 [dependencies]
 async-trait = "^0.1.88"
 base64 = "0.22.1"
 chrono = "^0.4.40"
 csv = "^1.3.1"
-fractic-core = { git = "https://github.com/fractic-io/rust-core.git" }
-fractic-currency-conversion = { git = "https://github.com/fractic-io/rust-currency-conversion.git" }
-fractic-server-error = { git = "https://github.com/fractic-io/rust-server-error.git" }
+fractic-core = { version = "0.2.0-beta.1", git = "https://github.com/fractic-io/rust-core.git" }
+fractic-currency-conversion = { version = "0.2.0-beta.1", git = "https://github.com/fractic-io/rust-currency-conversion.git" }
+fractic-server-error = { version = "0.6.0-beta.1", git = "https://github.com/fractic-io/rust-server-error.git" }
 futures = "^0.3.31"
 iso_currency = "^0.5.3"
 num-format = "^0.4.4"
