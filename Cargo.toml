@@ -8,6 +8,7 @@ repository = "https://github.com/fractic-io/rust-ifrs-hledger"
 readme = "README.md"
 keywords = ["hledger", "accounting", "ifrs", "finance"]
 categories = ["finance"]
+exclude = ["/AGENTS.md", "/CLAUDE.md", "/_"]
 
 [dependencies]
 async-trait = "^0.1.88"
