@@ -5,11 +5,9 @@ datasources → domain `FinancialRecords` (accounts, transactions, assertions,
 end-of-year entries, cash-flow tracing tags) → a `ProcessUsecase` → the
 hledger printer.
 
-- `src/hdr/mod.rs` is the public interface: it lists every name a client can
-  import, and `lib.rs` re-exports it at the crate root. Code can move behind
-  it freely; a name added, renamed or removed there changes the interface.
-- `README.md` is also the crate's rustdoc front page, and its examples run
-  as doctests.
+- `src/hdr/mod.rs` is the public interface: it names every export, and
+  clients import them from the crate root. `README.md` is also the rustdoc
+  front page, so `cargo test` compiles its examples.
 - The README's "Input" section describes the CSV columns, which the
   datasources in `src/impl/data/datasources/` read by position: a change to
   one changes the other.
