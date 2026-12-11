@@ -57,32 +57,22 @@ pub(crate) mod presentation {
     pub(crate) mod utils;
 }
 
-// Public exports.
+// Short paths for the rest of the crate.
 // ---
 
-#[doc(hidden)]
-pub mod exports {
-    // This mod represents how clients see the library, and can differ from the
-    // internal structure.
-    //
-    // The contents of this mod are re-exported in the root of the crate.
-
-    pub mod entities {
-        pub use crate::domain::entities::account::*;
-        pub use crate::domain::entities::annotation::*;
-        pub use crate::domain::entities::assertion::*;
-        pub use crate::domain::entities::assertion_spec::*;
-        pub use crate::domain::entities::cashflow_tracing_tag::*;
-        pub use crate::domain::entities::command::*;
-        pub use crate::domain::entities::decorator_logic::*;
-        pub use crate::domain::entities::end_of_year_entry::*;
-        pub use crate::domain::entities::financial_records::*;
-        pub use crate::domain::entities::handlers::*;
-        pub use crate::domain::entities::transaction::*;
-        pub use crate::domain::entities::transaction_spec::*;
-    }
-
-    pub mod utils {
-        pub use crate::presentation::utils::format_amount;
+pub(crate) mod exports {
+    pub(crate) mod entities {
+        pub(crate) use crate::domain::entities::account::*;
+        pub(crate) use crate::domain::entities::annotation::*;
+        pub(crate) use crate::domain::entities::assertion::*;
+        pub(crate) use crate::domain::entities::assertion_spec::*;
+        pub(crate) use crate::domain::entities::cashflow_tracing_tag::*;
+        pub(crate) use crate::domain::entities::command::*;
+        pub(crate) use crate::domain::entities::decorator_logic::*;
+        pub(crate) use crate::domain::entities::end_of_year_entry::*;
+        pub(crate) use crate::domain::entities::financial_records::*;
+        pub(crate) use crate::domain::entities::handlers::*;
+        pub(crate) use crate::domain::entities::transaction::*;
+        pub(crate) use crate::domain::entities::transaction_spec::*;
     }
 }

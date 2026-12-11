@@ -2,7 +2,7 @@ use std::{iter::once, path::PathBuf, str::FromStr as _, vec};
 
 use async_trait::async_trait;
 use chrono::NaiveDate;
-use fractic_currency_conversion::util::FxUtil;
+use fractic_currency_conversion::FxUtil;
 use fractic_server_error::ServerError;
 
 use crate::{
